@@ -1,0 +1,1174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbeaf0">
+  <title>Sugar Tens</title>
+  <style>
+    /*
+    Embedded Fredoka numeral subset
+    Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+    
+    This Font Software is licensed under the SIL Open Font License, Version 1.1.
+    This license is copied below, and is also available with a FAQ at:
+    http://scripts.sil.org/OFL
+    
+    
+    -----------------------------------------------------------
+    SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+    -----------------------------------------------------------
+    
+    PREAMBLE
+    The goals of the Open Font License (OFL) are to stimulate worldwide
+    development of collaborative font projects, to support the font creation
+    efforts of academic and linguistic communities, and to provide a free and
+    open framework in which fonts may be shared and improved in partnership
+    with others.
+    
+    The OFL allows the licensed fonts to be used, studied, modified and
+    redistributed freely as long as they are not sold by themselves. The
+    fonts, including any derivative works, can be bundled, embedded, 
+    redistributed and/or sold with any software provided that any reserved
+    names are not used by derivative works. The fonts and derivatives,
+    however, cannot be released under any other type of license. The
+    requirement for fonts to remain under this license does not apply
+    to any document created using the fonts or their derivatives.
+    
+    DEFINITIONS
+    "Font Software" refers to the set of files released by the Copyright
+    Holder(s) under this license and clearly marked as such. This may
+    include source files, build scripts and documentation.
+    
+    "Reserved Font Name" refers to any names specified as such after the
+    copyright statement(s).
+    
+    "Original Version" refers to the collection of Font Software components as
+    distributed by the Copyright Holder(s).
+    
+    "Modified Version" refers to any derivative made by adding to, deleting,
+    or substituting -- in part or in whole -- any of the components of the
+    Original Version, by changing formats or by porting the Font Software to a
+    new environment.
+    
+    "Author" refers to any designer, engineer, programmer, technical
+    writer or other person who contributed to the Font Software.
+    
+    PERMISSION & CONDITIONS
+    Permission is hereby granted, free of charge, to any person obtaining
+    a copy of the Font Software, to use, study, copy, merge, embed, modify,
+    redistribute, and sell modified and unmodified copies of the Font
+    Software, subject to the following conditions:
+    
+    1) Neither the Font Software nor any of its individual components,
+    in Original or Modified Versions, may be sold by itself.
+    
+    2) Original or Modified Versions of the Font Software may be bundled,
+    redistributed and/or sold with any software, provided that each copy
+    contains the above copyright notice and this license. These can be
+    included either as stand-alone text files, human-readable headers or
+    in the appropriate machine-readable metadata fields within text or
+    binary files as long as those fields can be easily viewed by the user.
+    
+    3) No Modified Version of the Font Software may use the Reserved Font
+    Name(s) unless explicit written permission is granted by the corresponding
+    Copyright Holder. This restriction only applies to the primary font name as
+    presented to the users.
+    
+    4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+    Software shall not be used to promote, endorse or advertise any
+    Modified Version, except to acknowledge the contribution(s) of the
+    Copyright Holder(s) and the Author(s) or with their explicit written
+    permission.
+    
+    5) The Font Software, modified or unmodified, in part or in whole,
+    must be distributed entirely under this license, and must not be
+    distributed under any other license. The requirement for fonts to
+    remain under this license does not apply to any document created
+    using the Font Software.
+    
+    TERMINATION
+    This license becomes null and void if any of the above conditions are
+    not met.
+    
+    DISCLAIMER
+    THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+    EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+    MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+    OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+    COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+    INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+    DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+    FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+    OTHER DEALINGS IN THE FONT SOFTWARE.
+    */
+    @font-face {
+      font-family: "Fredoka Digits";
+      src: url("data:font/woff2;base64,d09GMgABAAAAAAboAA8AAAAAC3gAAAaOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGx4cLgZgP1NUQVRAADwRCAqMFIlsCxoAATYCJAMwBCAFhEIHIAwHGy4JEdWkHsg0UhbO388qHbonyaS3WYYAELf6hF+tEUFQlKE2ZWbkA3TzXx58F3G3uab+wBrkui9AnaypLQrJDlBW2Fr1wFcEVwUMQlbIbiznCqyaKXR+wvoZv8NuInuFM/HMOhAAFVO1NbR3/9Gz8IYCxe26KYlgl8ogi9sjHt67/Rra01tvn0ND9hGuV6Qp0kV4AJKQLkrWI/nzdB2raSmCmA7vFztF++HeiTdv7t5DK2ZikzzsakKT/BP/AcxaP/RPapSuzYQCAsEbEgBN482Nfnjw8O0GEx/uvn1IKFsgSVoif9zlPgLy4AXAADIryKMqDQoWgqfESeD4MVpnYqXrun/dMVbMLAK5LgJM8JX5EbzgMikEkL5pNgUAC8WElZwM+hcoSkSIv/+mQ3MPzgucuzAwcF7gCQ8/5bafh+8tYdu2TdxxHIcZlmVZ0E3TNM8bDSUZGUTcblbFoAndGrolmsmDtzCjCYreeDm3enF+xpYLBVWL8lI3nhPNxBMSwlscx+kgXlyvisrcROiJuarITybuOAuj2rXWwcHeuRozqvKgF1aq0Nemc2ZkxU2KyqtjxkAJ0V6ozideUMOMmgLi+dVzbdIKOzfXJ0+JSSgZ0dgxtbC0UYuqKyrabuEtkZ9M5JvexGPCr6Q0rMuqi7jIZJ5QwIy8JPEHibnnhF2fHxadTzwhPCaHGVnzorKymNGw3jsyI7XITDUye352Pl2JSSlg5zjk5RapZ2NiYtjVEDA952XNQjYIc7AwEWEx2yV8x/kld9QWQi+qOyey4yl8HVP2Fs5hftvCTztlQo/NnLWxoqQgRovKLi7HJebakliYGxkeHZVXVGYNXHb2yhmVQ8+rOieyz67QGSlJodBI7gh+KW+ZaV7R/4mEvWx4+WXtKc9TmBWy68qSD2OzdDXudmOQe5O2NianJigpoSooOktX624LMXrYtLUxmeWByTO14zss9/HmWcXVDor2ENekWCTVnvB08WcF0AEICGAFUgFYufbkpTn7wtymDtn5ZO6aUCVsAtV5lU/9uzP60piSiLSItQbSabevrN3oHTKi4QtNfS8hTNqq5LQa/7jMTkmWTllB8sy3E6bInC7dI33zaX2BmYTCJ7JWlx7rl+NsLpaMvN7Vf8BJg467VCybckhFRtZSVE2EUB5Lewvz8qXyoBbj2MEp5LoP3refEhni8Ngqw111Jm0YYnr+3HW5WmGxtugWh61O1DcbMdDN8K2JcHETluXsGzzqh7o8S7Ve5jPgK2341kTqyc5f8YkItHi/PGq97evlfsdxfr672xxjmOsrmcJWIpMwJRKP0lfhI3K8Dm53WlfqSeuUU15r34MU59P6BJ7PRnd78ZXLAn5wkT4pkSoMSY1v1zoR7t657Swx/Stz9YMsLeuyutOpxPd8iqrzJY1pYsm/N56HfY+slSYyzWJropNimZYxaWOVhXqJWBMmlU9KEsoICw47Gf73I8yKFiF1kaWmNL72E+Gbb6ASvvs0UM9sQj9dhbk2od7coKsL8Rn7HwSR0THW0sKqDl8565a1xG1TsSYurq6lOTmJMcc2xItumuiRhvDTs1YSKnNAaVpMmTpkgmopI5UxW9SqJd1k0m5bVSaJp4IkAz0lYrWcJIPU6OTs8zOBovLMpDFNIv5/2+uy7+Zz0gSmWWxNVHIc0yLGmtPeEtOvKlc/2NKyLqsHnbpA2bFQKNcVKpSNWpkwLPm+w+6xzZYLFeuF9Z5x35w4nJdD0au5d2/ma++ndcpyjHW4cDtwbovAv1lxBuIG7+KOdYz9n87tcH9SwWU3thph7DhIWAPgzU6GtF7DpuDD+gYftofAEyrZekh8+CQXu6EfBLDf0n2yjYPgppcurrMuWcni6ljQ4KmODQ9c13FgxsJZLlrHgwzDdXxo0FzrgQiEcSwYGy0B690kRB0PXnADj/fhY3nogM5oh0a0RTEYtEMrWNABbWFHuRi3oytaaiwjsi1EzL2lK7qiI2JghBFdYENntNLZrg4bIiJipC1CFjzfAkbkIw05SENnMLDrq9ugEcEgyTIw6Mz22w5oDw3CEAITTAgtzWPRBV1gBzPWUvyit7VAN7RFIzoTWtYUW9EBHdHrCMTxMHAMztQMDUrQcrFmgW0F6IwOaA0GNuJIMrpdDHbobBdo4HdJti56pAVaIUPd0ORst6ED2sGIlmhE8yO/vitaoRHGg4Xy0V4H/x8Bat7lmIswBIU7WY5hG7njAAAAAA==") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0030-0039;
+    }
+    :root {
+      color-scheme: light;
+      font-family: "Trebuchet MS", system-ui, sans-serif;
+      color: #55364d;
+      background: #fbeaf0;
+      --berry: #964269;
+      --berry-ink: #693752;
+      --paper: #fffaf5;
+      --gap: clamp(4px, 1.3vw, 9px);
+      --tile-radius: clamp(8px, 2.7vw, 16px);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 2px 2px, #c67d9b1b 1.5px, transparent 1.6px) 0 0 / 19px 19px,
+        radial-gradient(ellipse at 11% 6%, #ffebd9, transparent 48%),
+        radial-gradient(ellipse at 93% 19%, #eadbf3, transparent 48%),
+        #fbeaf0;
+    }
+    button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+    button:disabled { cursor: default; }
+    button:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+    .game { width: min(100% - 28px, 625px); margin: 0 auto; padding: clamp(15px, 4vw, 39px) 0 max(29px, env(safe-area-inset-bottom)); }
+    .hud { position: relative; display: flex; align-items: end; min-height: 88px; padding: 0 8px 11px; margin-bottom: 9px; border-radius: 21px 21px 14px 14px; background: linear-gradient(116deg, #ffeadf7a, #f8d9e66b); }
+    h1 { position: relative; z-index: 1; font: 850 clamp(2rem, 9vw, 3.75rem)/1.03 "Arial Rounded MT Bold", ui-rounded, "Trebuchet MS", system-ui, sans-serif; letter-spacing: -.042em; margin: 0; color: var(--berry-ink); text-shadow: 0 3px #fff8ee; }
+    h1 span { color: var(--berry); }
+    .mascot-scene { position: absolute; top: 0; right: 14px; width: 112px; height: 83px; pointer-events: none; }
+    .mascot-scene::before, .mascot-scene::after { content: ""; position: absolute; width: 13px; aspect-ratio: 1; background: #d8809d; clip-path: polygon(50% 0, 63% 37%, 100% 50%, 63% 63%, 50% 100%, 37% 63%, 0 50%, 37% 37%); }
+    .mascot-scene::before { left: 3px; top: 27px; }
+    .mascot-scene::after { right: 1px; top: 12px; width: 10px; background: #d8a14d; }
+    .mascot {
+      position: absolute; left: 21px; bottom: 9px; width: 73px; height: 71px;
+      transform: rotate(-9deg); transform-origin: center bottom;
+    }
+    .mascot-ear { position: absolute; top: 0; left: 14px; width: 20px; height: 33px; transform: rotate(-12deg); border: 1px solid #dfabc0; border-radius: 12px 12px 8px 8px; background: #fff7ee; box-shadow: inset 0 2px #fff; }
+    .mascot-ear::before { content: ""; position: absolute; inset: 5px 5px 7px; border-radius: 10px; background: #f5c7d6; }
+    .mascot-ear + .mascot-ear { left: 41px; transform: rotate(14deg); }
+    .mascot-face { position: absolute; inset: 23px 0 0; border: 1px solid #dfabc0; border-radius: 45% 44% 39% 40%; background: linear-gradient(#fff9ef, #ffe7e2); box-shadow: inset 0 2px #fff, inset 0 -4px #f2c4cc, 0 3px #b55a8621; }
+    .mascot-face::before, .mascot-face::after { content: ""; position: absolute; }
+    .mascot-face::before { top: 18px; left: 19px; width: 5px; height: 7px; border-radius: 50%; background: #663b50; box-shadow: 27px 0 #663b50, -5px 8px 0 2px #ec9ab666, 32px 8px 0 2px #ec9ab666; }
+    .mascot-face::after { top: 22px; left: 31px; width: 10px; height: 7px; border: solid #8e4d68; border-width: 0 1.5px 1.5px; border-radius: 0 0 8px 8px; }
+
+    .cabinet { padding: clamp(9px, 2.6vw, 18px); border: 2px solid #fffaf5; border-radius: 27px; background: var(--paper); box-shadow: 0 0 0 1px #e9c8d5, 0 5px #edc9da, 0 15px 35px #8a41681a; }
+    .round-controls, .scoreboard, .difficulty { display: flex; align-items: center; }
+    .round-controls { position: relative; z-index: 6; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin-bottom: 9px; }
+    .difficulty { gap: 2px; padding: 3px; border: 1px solid #edd4df; border-radius: 11px; background: #f8e9ee; }
+    .difficulty button { min-height: 31px; padding: 2px clamp(5px, 1.6vw, 11px); border: 1px solid transparent; border-radius: 8px; background: transparent; color: #754966; font-size: .79rem; font-weight: 750; }
+    .difficulty button[aria-pressed="true"] { border-color: #e9c6d6; background: #fff9f6; color: var(--berry); box-shadow: 0 1px #eacbd8; }
+    .difficulty button:hover { color: var(--berry); }
+    .scoreboard { gap: clamp(4px, 1.5vw, 9px); margin-left: auto; }
+    .score-stat { display: grid; justify-items: center; gap: 1px; min-width: 42px; padding: 3px 4px; color: #79556b; font-size: .72rem; white-space: nowrap; }
+    .score-stat strong { min-height: 1em; color: var(--berry-ink); font: 600 1.18rem/1 "Fredoka Digits", ui-rounded, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+    .rules-help summary { display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 4px 9px; border: 1px solid #eccddb; border-radius: 9px; color: var(--berry); background: #fff8f5; font-size: .79rem; font-weight: 750; white-space: nowrap; cursor: pointer; }
+    .rules-help summary::-webkit-details-marker { display: none; }
+    .rules-help summary::after { content: ""; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-1px) rotate(45deg); }
+    .rules-help[open] summary::after { transform: translateY(1px) rotate(225deg); }
+    .rules-help summary:focus-visible { outline: 2px solid var(--berry); outline-offset: 2px; }
+    .rules-panel { position: absolute; z-index: 4; top: calc(100% + 4px); right: 0; width: min(100%, 355px); max-height: 60vh; overflow: auto; padding: 12px 14px; border: 1px solid #eccddb; border-radius: 12px; background: #fffaf6; color: #69445d; box-shadow: 0 3px 16px #7546622e; font-size: .86rem; line-height: 1.45; }
+    .rules-help:not([open]) .rules-panel { display: none; }
+    .rules-panel ul { margin: 0; padding-left: 1.12rem; }
+    .rules-panel li + li { margin-top: 6px; }
+    .rules-panel dl { display: grid; grid-template-columns: 1fr auto; gap: 3px 12px; margin: 10px 0 0; padding-top: 8px; border-top: 1px solid #f0d9e3; }
+    .rules-panel dd { margin: 0; color: var(--berry); font-weight: 750; }
+    .arena { position: relative; }
+    #board { overflow: hidden; padding: clamp(7px, 1.8vw, 13px); border: 1px solid #ecd1de; border-radius: 17px; min-height: 64px; background: #f2e1e9; box-shadow: inset 0 2px #eacfdc, 0 1px #fff; }
+    .row { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--gap); }
+    .row + .row { margin-top: var(--gap); }
+    .slot { position: relative; aspect-ratio: 1; min-width: 0; border-radius: var(--tile-radius); }
+    .slot.blank { border: 1px solid #ead3dc; background: #ecd9e2; box-shadow: inset 0 2px #e7cbd831; }
+    .chip {
+      --fill: #ffe8ec; --edge: #e8b8cb; --base: #ebbecd; --ink: #75405d;
+      display: grid; place-items: center; width: 100%; height: 100%; border: 1px solid var(--edge);
+      border-radius: inherit; padding: 0 0 1px; background: linear-gradient(155deg, #fff9, transparent 68%), var(--fill);
+      box-shadow: inset 0 1.5px #fffd, inset 0 -3.5px var(--base), 0 1px #7e406f19; color: var(--ink);
+      font-family: "Fredoka Digits", "Arial Rounded MT Bold", ui-rounded, system-ui, sans-serif;
+      font-size: clamp(1.14rem, 5.55vw, 2.26rem); line-height: 1; font-weight: 600; font-variant-numeric: tabular-nums;
+      transition: background-color 130ms, border-color 130ms, box-shadow 130ms;
+    }
+    @media (hover: hover) {
+      button.chip:hover { border-color: color-mix(in srgb, var(--ink) 59%, var(--edge)); }
+    }
+    button.chip:focus-visible { outline-offset: -3px; }
+    button.chip[aria-pressed="true"] {
+      color: #fff; border-color: #914065; background: linear-gradient(#bf7295, #a64e78);
+      box-shadow: inset 0 2px #f7d1e580, inset 0 -3.5px #95436b, 0 2px #9a486d24;
+      animation: press-pop 175ms cubic-bezier(.2,.75,.35,1.17);
+    }
+    button.chip.is-hint { border: 2px dashed #9e557f; animation: hint-glow 530ms ease-in-out 2; }
+    button.chip.is-error { color: #7d2e47; border-color: #bc536a; background: #ffdee4; box-shadow: inset 0 0 0 1px #bc536a, inset 0 -4px #f4b3c1; }
+
+    .dock { position: sticky; z-index: 4; bottom: max(7px, env(safe-area-inset-bottom)); margin-top: 11px; padding: 5px; border: 1px solid #efd5de; border-radius: 15px; background: #f9e9ee; box-shadow: 0 2px #efd2de; }
+    .actions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+    .action { display: flex; align-items: center; justify-content: center; gap: 5px; min-height: 45px; padding: 6px 1px; border: 1px solid #eacbd8; border-radius: 11px; background: #fffaf5; box-shadow: inset 0 -2px #f2dee4, 0 1px #eccbd8; font-size: .84rem; font-weight: 750; white-space: nowrap; }
+    .action:not(:disabled):hover { border-color: #c181a0; }
+    .action:not(:disabled):active { transform: translateY(1px); box-shadow: inset 0 1px #d4a5b736; }
+    .action:disabled { color: #8b6a7c; background: #f5e5eb; border-color: #efd8e1; box-shadow: none; }
+    .action-icon { font: 750 1.06rem/1 system-ui, sans-serif; color: var(--berry); }
+    .action:disabled .action-icon { color: inherit; }
+    .action-count { display: inline-grid; min-width: 1.25em; min-height: 1.25em; place-items: center; padding: 0 2px; border-radius: 999px; background: #f1dbe6; color: #79415f; font: 800 .75rem/1.2 system-ui, sans-serif; }
+    #add:not(:disabled), .cabinet.finished #new { color: #fff; border-color: #93446d; background: #a9517c; box-shadow: inset 0 -2px #914067, 0 1px #894065; }
+    #add:not(:disabled) .action-icon, .cabinet.finished #new .action-icon { color: #fff; }
+    #notice { position: absolute; z-index: 1; left: 50%; bottom: calc(100% + 9px); transform: translateX(-50%); max-width: 100%; width: max-content; padding: 6px 12px; border: 1px solid #eac8d6; border-radius: 999px; background: #fffaf6; color: var(--berry-ink); box-shadow: 0 3px 10px #75466221; font-size: .8rem; font-weight: 750; pointer-events: none; }
+    #notice[data-tone="error"] { color: #7d3048; border-color: #edb6c3; background: #fff0f3; }
+    #notice:empty, #notice[data-tone="quiet"] { clip-path: inset(50%); width: 1px; height: 1px; padding: 0; border: 0; overflow: hidden; white-space: nowrap; }
+
+    #effects { position: absolute; z-index: 5; inset: 0; pointer-events: none; }
+    .trace { position: absolute; z-index: 2; height: 0; --pace: cubic-bezier(.31,.1,.58,.92); transform: rotate(var(--angle)); transform-origin: center left; animation: trace-fade 155ms ease-out var(--fade) both; }
+    .trace-line { position: absolute; inset: -1px 0 auto; height: 2px; border-radius: 999px; background: linear-gradient(90deg, #eb9dbc, #f8c8d6 50%, #fff5e1); box-shadow: 0 0 0 .5px #a94c77b5, 0 0 4px #e78caa80; transform-origin: left center; animation: trace-draw var(--travel) var(--pace) var(--delay) both; }
+    .trace-runner { position: absolute; inset: -12px 0 auto; height: 24px; clip-path: inset(0 -9px 0 -2px); }
+    .trace-bead { position: absolute; left: -3.5px; top: 8.5px; width: 7px; height: 7px; border-radius: 50%; background: #fff6df; box-shadow: 0 0 0 1px #d481a8, 0 0 7px #ef9ab9; animation: trace-bead var(--travel) var(--pace) var(--delay) both; }
+    .trace-bead::before { content: ""; position: absolute; top: 1px; right: 4px; width: var(--tail); height: 5px; background: linear-gradient(90deg, #ffd0dc00, #fac4d5ad 64%, #fff3d9); clip-path: polygon(0 50%, 100% 0, 100% 100%); }
+    .trace-gate { position: absolute; z-index: 3; width: 8px; height: 8px; margin: -4px 0 0 -4px; border: 1px solid #c57b9e; border-radius: 50%; background: #ffefda; box-shadow: 0 0 4px #eaa4be; animation: gate-light 165ms ease-out var(--arrive) both; }
+    .ghost { position: absolute; border-radius: var(--tile-radius); }
+    .ghost .chip { animation: dissolve 205ms ease-in-out var(--reveal) both; }
+    .match-halo { position: absolute; z-index: 3; width: var(--size); height: var(--size); border: 1px solid #d885ac; border-radius: 50%; box-shadow: 0 0 4px #fff3dd; animation: halo-out 215ms ease-out var(--reveal) both; }
+    .match-glint { position: absolute; z-index: 3; width: 14px; height: 14px; margin: -7px 0 0 -7px; background: #fff3d7; filter: drop-shadow(0 0 2px #ae567f); animation: match-glint 170ms ease-out var(--reveal) both; }
+    .spark, .confetti { position: absolute; z-index: 3; width: var(--size); height: var(--size); margin: calc(var(--size) / -2) 0 0 calc(var(--size) / -2); border-radius: 50%; background: var(--color); animation: sugar-flight var(--life) linear var(--delay) both; }
+    .confetti { left: 50%; top: 50%; }
+    .match-glint, [data-shape="star"] { clip-path: polygon(50% 0, 63% 37%, 100% 50%, 63% 63%, 50% 100%, 37% 63%, 0 50%, 37% 37%); }
+    .score-pop { position: absolute; z-index: 4; padding: 2px 5px; border: 1px solid #edcbd7; border-radius: 8px; background: #fff8ed; color: var(--berry); font: 600 .9rem/1 "Fredoka Digits", system-ui, sans-serif; white-space: nowrap; animation: score-rise 435ms ease-out var(--reveal) both; }
+    .match-flash { position: absolute; border-radius: var(--tile-radius); border: 2px solid #a9507a; background: #ffe9d5a6; }
+    .victory { display: grid; place-content: center; justify-items: center; gap: 13px; min-height: 170px; color: var(--berry); font-size: 1.35rem; font-weight: 850; animation: victory-in 275ms ease-out var(--victory-delay, 0ms) both; }
+    .victory-icon { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 18px; border: 1px solid #e8c697; background: linear-gradient(#fff0d0, #ffe4b3); box-shadow: inset 0 2px #fff7e4, inset 0 -4px #ecc995; color: #855630; font: 800 2rem/1 system-ui, sans-serif; transform: rotate(-9deg); }
+
+    @keyframes press-pop { 0% { transform: scale(.93); } 66% { transform: scale(1.065); } }
+    @keyframes hint-glow { 50% { box-shadow: inset 0 0 0 4px #cf88a67a; } }
+    @keyframes trace-draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes trace-bead { 0% { transform: translateX(0); opacity: 0; } 13% { opacity: 1; } 87% { opacity: 1; } 100% { transform: translateX(var(--length)); opacity: .22; } }
+    @keyframes trace-fade { to { opacity: 0; } }
+    @keyframes gate-light { 0% { opacity: 0; transform: scale(.5); } 23% { opacity: .9; } 100% { opacity: 0; transform: scale(1.38); } }
+    @keyframes dissolve { 0% { opacity: 1; } 21% { transform: scale(1.045,.98); filter: brightness(1.13); } 53% { opacity: .85; } 100% { opacity: 0; transform: translateY(2px) scale(.5); } }
+    @keyframes halo-out { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.58); } 20% { opacity: .77; } 100% { opacity: 0; transform: translate(-50%, -50%) scale(1.35); } }
+    @keyframes match-glint { 0% { opacity: 0; transform: scale(.3) rotate(-15deg); } 22% { opacity: 1; transform: scale(1.12); } 100% { opacity: 0; transform: scale(.55) rotate(19deg); } }
+    @keyframes score-rise { 0% { opacity: 0; transform: translate(-50%, 5px) scale(.8); } 20%, 65% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -20px); } }
+    @keyframes victory-in { from { opacity: 0; transform: translateY(6px) scale(.94); } }
+    @keyframes sugar-flight {
+      0% { opacity: 0; transform: scale(.38); animation-timing-function: cubic-bezier(.18,.73,.42,1); }
+      40% { opacity: 1; transform: translate(var(--mid-x), var(--mid-y)) rotate(var(--turn)) scale(1); animation-timing-function: ease-in; }
+      100% { opacity: 0; transform: translate(var(--x), var(--y)) rotate(var(--spin)) scale(.38); }
+    }
+    @media (max-width: 475px) {
+      .game { width: calc(100% - 18px); padding-top: 15px; }
+      .hud { min-height: 71px; padding: 0 6px 9px; margin-bottom: 8px; }
+      .mascot-scene { transform: scale(.79); transform-origin: top right; right: 10px; }
+      .action { font-size: .76rem; gap: 3px; }
+      .action-icon { font-size: .92rem; }
+      #new .action-icon { display: none; }
+    }
+    @media (max-width: 345px) {
+      h1 { font-size: clamp(1.68rem, 9.1vw, 2rem); }
+      .mascot-scene { transform: scale(.68); right: 7px; top: 5px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .spark, .confetti, .trace-runner, .trace-gate, .match-halo, .match-glint { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="game">
+    <section class="cabinet" aria-label="Game" id="cabinet">
+      <header class="hud">
+        <h1>Sugar <span>Tens</span></h1>
+        <div class="mascot-scene" aria-hidden="true">
+          <div class="mascot" id="mascot"><span class="mascot-ear"></span><span class="mascot-ear"></span><span class="mascot-face"></span></div>
+        </div>
+      </header>
+      <div class="round-controls">
+        <div class="difficulty" role="group" aria-label="Difficulty">
+          <button type="button" data-difficulty="easy" aria-pressed="false">Easy</button>
+          <button type="button" data-difficulty="normal" aria-pressed="true">Standard</button>
+          <button type="button" data-difficulty="hard" aria-pressed="false">Challenge</button>
+        </div>
+        <div class="scoreboard" role="group" aria-label="Scores">
+          <div class="score-stat">Score <strong id="score">0</strong></div>
+          <div class="score-stat">Best <strong id="best">0</strong></div>
+          <details class="rules-help">
+            <summary>How to Play</summary>
+            <div class="rules-panel">
+              <ul>
+                <li>Tap two equal numbers or two that add up to 10.</li>
+                <li>Connect along a row, column, or diagonal, or wrap from the last number in one row to the first in the next. Only empty cells can lie between the pair.</li>
+                <li>When no matches remain, tap <strong>Add</strong> to copy the remaining numbers to the bottom in order. Adds are limited.</li>
+                <li>Aim for a high score. The round ends when you clear the board or run out of matches and adds. Some Challenge boards cannot be cleared.</li>
+              </ul>
+              <dl aria-label="Scoring">
+                <dt>Adjacent match</dt><dd>+1</dd>
+                <dt>Match across gaps</dt><dd>+4</dd>
+                <dt>Each cleared row</dt><dd>+10</dd>
+                <dt>Clear the board</dt><dd>+150</dd>
+              </dl>
+            </div>
+          </details>
+        </div>
+      </div>
+      <div class="arena" id="arena">
+        <div id="board" role="group" aria-label="Board"></div>
+        <div id="effects" aria-hidden="true"></div>
+      </div>
+      <div class="dock">
+        <div id="notice" role="status" aria-atomic="true"></div>
+        <div class="actions" role="group" aria-label="Game actions">
+          <button type="button" id="add" class="action"><span class="action-icon" aria-hidden="true">+</span>Add <span id="copies" class="action-count" aria-hidden="true"></span></button>
+          <button type="button" id="hint" class="action"><span class="action-icon" aria-hidden="true">✦</span>Hint</button>
+          <button type="button" id="undo" class="action"><span class="action-icon" aria-hidden="true">↶</span>Undo</button>
+          <button type="button" id="new" class="action"><span class="action-icon" aria-hidden="true">↻</span>New Game</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script id="rules">
+    const width = 8;
+    const difficulties = {
+      easy: { tiles: 25, copies: 4 },
+      normal: { tiles: 39, copies: 3 },
+      hard: { tiles: 56, copies: 2 },
+    };
+    const digits = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+    const isNumber = Number.isInteger;
+
+    function numbersMatch(first, second) {
+      return isNumber(first) && isNumber(second) && (first === second || first + second === 10);
+    }
+
+    function matchKey(first, second) {
+      return first < second ? `${first}:${second}` : `${second}:${first}`;
+    }
+
+    function analyzeBoard(board) {
+      const matches = new Map();
+      const columns = [];
+      const rising = new Map();
+      const falling = new Map();
+      let previousRowLast;
+      let firstPair = null;
+      let count = 0;
+
+      function record(first, second, kind) {
+        if (first === undefined || !numbersMatch(board[first], board[second])) return;
+        const key = matchKey(first, second);
+        if (matches.has(key)) return;
+        const pair = { first, second, kind };
+        matches.set(key, pair);
+        if (!firstPair || first < firstPair.first || (first === firstPair.first && second < firstPair.second)) {
+          firstPair = pair;
+        }
+      }
+
+      for (let start = 0; start < board.length; start += width) {
+        const row = start / width;
+        let rowLast;
+        for (let column = 0; column < width && start + column < board.length; column++) {
+          const index = start + column;
+          if (!isNumber(board[index])) continue;
+          count++;
+          record(rowLast, index, 'straight');
+          record(columns[column], index, 'straight');
+          record(rising.get(row + column), index, 'straight');
+          record(falling.get(row - column), index, 'straight');
+          if (rowLast === undefined) record(previousRowLast, index, 'wrap');
+          rowLast = columns[column] = index;
+          rising.set(row + column, index);
+          falling.set(row - column, index);
+        }
+        previousRowLast = rowLast;
+      }
+
+      return { count, matches, firstPair };
+    }
+
+    function clearPair(board, pair) {
+      const cleared = board.slice();
+      cleared[pair.first] = null;
+      cleared[pair.second] = null;
+
+      const nextBoard = [];
+      const keptRows = [];
+      for (let start = 0; start < cleared.length; start += width) {
+        const cells = cleared.slice(start, start + width);
+        if (cells.some(isNumber)) {
+          keptRows.push(start / width);
+          nextBoard.push(...cells);
+        }
+      }
+      return { board: nextBoard, keptRows };
+    }
+
+    function appendRemaining(board) {
+      return board.concat(board.filter(isNumber));
+    }
+
+    function scorePair(board, pair, next) {
+      const firstRow = Math.floor(pair.first / width);
+      const secondRow = Math.floor(pair.second / width);
+      const gap = pair.kind === 'wrap'
+        ? pair.second - pair.first
+        : Math.max(secondRow - firstRow, Math.abs(pair.second % width - pair.first % width));
+      const clearedRows = Math.ceil(board.length / width) - next.keptRows.length;
+      return (gap > 1 ? 4 : 1) + clearedRows * 10 + (next.board.length === 0 ? 150 : 0);
+    }
+
+    function randomItem(items, random) {
+      return items[Math.floor(random() * items.length)];
+    }
+
+    function shuffle(items, random) {
+      for (let index = items.length - 1; index > 0; index--) {
+        const next = Math.floor(random() * (index + 1));
+        [items[index], items[next]] = [items[next], items[index]];
+      }
+      return items;
+    }
+
+    function createPartners(startRows, random) {
+      const partners = Array.from({ length: width * startRows }, (_, index) => index ^ 1);
+
+      function link(first, second) {
+        partners[first] = second;
+        partners[second] = first;
+      }
+
+      // Every flip replaces two pairs within the same square.
+      for (let turn = 0; turn < partners.length * 3; turn++) {
+        const row = Math.floor(random() * (startRows - 1));
+        const column = Math.floor(random() * (width - 1));
+        const corner = row * width + column;
+        const square = [corner, corner + 1, corner + width, corner + width + 1];
+        if (!square.every(index => square.includes(partners[index]))) continue;
+        const candidates = square.slice(1).filter(index => index !== partners[corner]);
+        const other = randomItem(candidates, random);
+        const remaining = square.slice(1).filter(index => index !== other);
+        link(corner, other);
+        link(...remaining);
+      }
+      return partners;
+    }
+
+    function createEasyBoard(random) {
+      const partners = createPartners(Math.floor(difficulties.easy.tiles / width), random);
+      const board = Array(partners.length);
+      partners.forEach((partner, index) => {
+        if (partner < index) return;
+        const value = randomItem(digits, random);
+        board[index] = value;
+        board[partner] = random() < .5 ? value : 10 - value;
+      });
+      // The lone final tile has a partner once its copy is added.
+      board.push(randomItem(digits, random));
+      return board;
+    }
+
+    function createNormalBoard(random) {
+      const offset = Math.floor(random() * digits.length);
+      const board = Array.from({ length: difficulties.normal.tiles }, (_, index) => digits[(offset + index) % digits.length]);
+      shuffle(board, random);
+      if (!analyzeBoard(board).firstPair) {
+        const match = board.findIndex((value, index) => index > 0 && numbersMatch(value, board[0]));
+        [board[1], board[match]] = [board[match], board[1]];
+      }
+      return board;
+    }
+
+    function createLockedBoard(random) {
+      const active = randomItem([1, 2, 3, 4], random);
+      const groups = shuffle([1, 2, 3, 4, 5].filter(group => group !== active), random);
+      const makeRow = (left, right) => Array.from({ length: width }, (_, index) => {
+        const group = index % 2 === 0 ? left : right;
+        return random() < .5 ? group : 10 - group;
+      });
+      const board = makeRow(active, active);
+      // The scoreable rows are isolated from the four blocking classes.
+      // Clearing them leaves full alternating rows whose copies keep the same pattern.
+      for (let repeat = 0; repeat < 2; repeat++) {
+        board.push(...makeRow(groups[0], groups[1]), ...makeRow(groups[2], groups[3]), ...makeRow(active, active));
+      }
+      return board;
+    }
+
+    function createHardBoard(random) {
+      if (random() < .18) return createLockedBoard(random);
+      const size = difficulties.hard.tiles;
+      const openings = Array.from({ length: Math.ceil(size / width) }, () => 1 + Math.floor(random() * (width - 2)));
+      const board = [];
+      for (let index = 0; index < size; index++) {
+        const column = index % width;
+        const previous = board[index - 1];
+        if (column === openings[Math.floor(index / width)]) {
+          board.push(random() < .5 ? previous : 10 - previous);
+          continue;
+        }
+        // Prefer isolated digits outside the opening pair planted in each row.
+        const neighbors = [previous, board[index - width]];
+        if (column > 0) neighbors.push(board[index - width - 1]);
+        if (column < width - 1) neighbors.push(board[index - width + 1]);
+        const available = digits.filter(value => neighbors.every(neighbor => !numbersMatch(neighbor, value)));
+        board.push(randomItem(available, random));
+      }
+      const groupOf = value => Math.min(value, 10 - value);
+      const counts = Array(6).fill(0);
+      for (const value of board) counts[groupOf(value)]++;
+      if (counts.every(count => count % 2 === 0)) {
+        const previous = groupOf(board.at(-1));
+        board[size - 1] = randomItem(digits.filter(value => groupOf(value) !== previous), random);
+      }
+      return board;
+    }
+
+    function createBoard(difficulty, previousBoard = null, random = Math.random) {
+      const generate = { easy: createEasyBoard, normal: createNormalBoard, hard: createHardBoard };
+      const board = generate[difficulty](random);
+      if (!previousBoard || board.some((value, index) => value !== previousBoard[index])) return board;
+      if (board.every(value => value === 5)) board[board.length - 1] = 1;
+      else return board.map(value => 10 - value);
+      return board;
+    }
+  </script>
+
+  <script id="game">
+    const boardView = document.getElementById('board');
+    const arena = document.getElementById('arena');
+    const effects = document.getElementById('effects');
+    const cabinet = document.getElementById('cabinet');
+    const mascot = document.getElementById('mascot');
+    const copiesView = document.getElementById('copies');
+    const notice = document.getElementById('notice');
+    const addButton = document.getElementById('add');
+    const hintButton = document.getElementById('hint');
+    const undoButton = document.getElementById('undo');
+    const newButton = document.getElementById('new');
+    const scoreView = document.getElementById('score');
+    const bestView = document.getElementById('best');
+    const difficultyButtons = document.querySelectorAll('[data-difficulty]');
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const sparks = ['#d886a8', '#c38cba', '#e7a8b2', '#dba663', '#f4c189'];
+    const sugarBits = [
+      { bend: -.53, reach: .53, size: 7, color: '#d984a7', shape: 'star' },
+      { bend: .47, reach: .47, size: 4, color: '#d8a063', shape: 'pearl' },
+      { bend: -1.04, reach: .33, size: 4, color: '#c57a9d', shape: 'pearl' },
+      { bend: 1.04, reach: .38, size: 6, color: '#e7b77b', shape: 'star' },
+      { bend: .12, reach: .63, size: 3, color: '#bd7297', shape: 'pearl' },
+    ];
+    const effectTimers = new Set();
+    const matchVoices = new Set();
+    const history = [];
+    const arrowSteps = { ArrowLeft: [0, -1], ArrowRight: [0, 1], ArrowUp: [-1, 0], ArrowDown: [1, 0] };
+    const storageKey = 'sugar-tens.best-scores.v1';
+    const bestScores = loadBestScores();
+
+    let board;
+    let analysis;
+    let difficulty = 'normal';
+    let roundStart = null;
+    let copies = difficulties[difficulty].copies;
+    let score = 0;
+    let selected = null;
+    let hinted = [];
+    let rejected = [];
+    let marked = [];
+    let errorTimer;
+    let audioContext;
+    let matchSound;
+    let audioEpoch = 0;
+    let chips = new Map();
+    let rows = [];
+    let tabStop = null;
+
+    function loadBestScores() {
+      const best = { easy: 0, normal: 0, hard: 0 };
+      try {
+        const saved = JSON.parse(window.localStorage.getItem(storageKey));
+        for (const key of Object.keys(best)) {
+          const value = saved?.[key];
+          if (Number.isSafeInteger(value) && value >= 0) best[key] = value;
+        }
+      } catch {
+        // Some browsers restrict storage for local files.
+      }
+      return best;
+    }
+
+    function recordBestScore() {
+      if (score <= bestScores[difficulty]) return;
+      bestScores[difficulty] = score;
+      try {
+        window.localStorage.setItem(storageKey, JSON.stringify(bestScores));
+      } catch {
+        // The current session still has the best score.
+      }
+    }
+
+    function announce(message, tone = 'quiet') {
+      notice.dataset.tone = tone;
+      const text = document.createElement('span');
+      text.textContent = message;
+      notice.replaceChildren(...(message ? [text] : []));
+    }
+
+    function announceBoard(message = '') {
+      if (analysis.count === 0) announce(`Board cleared! You scored ${score} points.`);
+      else if (!analysis.firstPair) {
+        const status = copies > 0 ? 'No matches left. Tap Add.' : `Game over · ${score} ${score === 1 ? 'point' : 'points'}`;
+        announce(status, 'status');
+      } else announce(message);
+    }
+
+    function refreshControls() {
+      const won = analysis.count === 0;
+      const finished = won || (!analysis.firstPair && copies === 0);
+      scoreView.textContent = String(score);
+      bestView.textContent = String(bestScores[difficulty]);
+      copiesView.textContent = String(copies);
+      addButton.setAttribute('aria-label', `Add rows. ${copies} ${copies === 1 ? 'use' : 'uses'} left.`);
+      addButton.disabled = won || copies === 0 || Boolean(analysis.firstPair);
+      hintButton.disabled = !analysis.firstPair;
+      undoButton.disabled = history.length === 0;
+      cabinet.classList.toggle('finished', finished);
+    }
+
+    function paintMarks() {
+      const next = [selected, ...hinted, ...rejected].filter(index => index !== null);
+      for (const index of new Set([...marked, ...next])) {
+        const chip = chips.get(index);
+        if (!chip) continue;
+        chip.setAttribute('aria-pressed', String(selected === index));
+        chip.classList.toggle('is-hint', hinted.includes(index));
+        chip.classList.toggle('is-error', rejected.includes(index));
+      }
+      marked = next;
+    }
+
+    function cancelError() {
+      window.clearTimeout(errorTimer);
+      rejected = [];
+    }
+
+    function replaceBoard(nextBoard, { addedFrom = null, focusIfDisabled = null } = {}) {
+      const hadBoardFocus = boardView.contains(document.activeElement);
+      cancelError();
+      selected = null;
+      hinted = [];
+      marked = [];
+      board = nextBoard;
+      analysis = analyzeBoard(board);
+      chips = new Map();
+      rows = [];
+      const fragment = document.createDocumentFragment();
+
+      for (let start = 0; start < board.length; start += width) {
+        const row = document.createElement('div');
+        const rowNumber = start / width;
+        row.className = 'row';
+        for (let column = 0; column < width; column++) {
+          const index = start + column;
+          const value = board[index];
+          const slot = document.createElement('div');
+          slot.className = 'slot';
+          if (isNumber(value)) {
+            const chip = document.createElement('button');
+            chip.className = 'chip';
+            chip.type = 'button';
+            chip.tabIndex = -1;
+            chip.textContent = String(value);
+            chip.dataset.index = String(index);
+            chip.setAttribute('aria-label', `Row ${rowNumber + 1}, column ${column + 1}, number ${value}`);
+            chip.setAttribute('aria-pressed', 'false');
+            slot.append(chip);
+            chips.set(index, chip);
+          } else {
+            if (index < board.length) slot.classList.add('blank');
+            slot.setAttribute('aria-hidden', 'true');
+          }
+          row.append(slot);
+        }
+        rows.push(row);
+        fragment.append(row);
+      }
+
+      if (analysis.count === 0) {
+        const victory = document.createElement('div');
+        const star = document.createElement('span');
+        const title = document.createElement('strong');
+        victory.className = 'victory';
+        star.className = 'victory-icon';
+        star.textContent = '★';
+        title.textContent = 'Board Cleared!';
+        victory.setAttribute('aria-hidden', 'true');
+        victory.append(star, title);
+        fragment.append(victory);
+      }
+
+      boardView.replaceChildren(fragment);
+      refreshControls();
+      let nextTab = addedFrom ?? tabStop ?? 0;
+      if (!chips.has(nextTab)) {
+        const indexes = Array.from(chips.keys());
+        nextTab = indexes.find(index => index >= nextTab) ?? indexes.at(-1) ?? null;
+      }
+      tabStop = nextTab;
+      if (tabStop !== null) chips.get(tabStop).tabIndex = 0;
+      if (hadBoardFocus || focusIfDisabled?.disabled) {
+        (chips.get(tabStop) ?? newButton).focus({ preventScroll: true });
+      }
+
+      if (addedFrom !== null && !motion.matches) {
+        for (let index = addedFrom; index < board.length; index++) {
+          chips.get(index).animate?.([
+            { opacity: 0, transform: 'translateY(10px) scale(.83)' },
+            { opacity: 1, transform: 'none' },
+          ], {
+            duration: 295, delay: Math.min(index - addedFrom, 13) * 17, fill: 'backwards',
+            easing: 'cubic-bezier(.2,.7,.35,1.17)',
+          });
+        }
+      }
+    }
+
+    function makeMatchSound(context) {
+      const duration = .16;
+      const rate = context.sampleRate;
+      const buffer = context.createBuffer(1, Math.ceil(duration * rate), rate);
+      const samples = buffer.getChannelData(0);
+      const turn = 2 * Math.PI;
+
+      function chime(time, frequency, decay) {
+        if (time <= 0) return 0;
+        return Math.sin(turn * frequency * time) * Math.min(1, time / .0025) * Math.exp(-time / decay);
+      }
+
+      for (let index = 0; index < samples.length; index++) {
+        const time = index / rate;
+        const popPhase = 190 * time + 5 * (1 - Math.exp(-time / .016));
+        const pop = .27 * Math.sin(turn * popPhase) * Math.exp(-time / .02);
+        const click = .085 * Math.sin(turn * 1780 * time) * Math.exp(-time / .0045);
+        const ring = .082 * chime(time - .009, 1046.5, .035) + .052 * chime(time - .022, 1568, .03);
+        const envelope = Math.min(1, time / .0016, (samples.length - 1 - index) / (rate * .019));
+        samples[index] = (pop + click + ring) * envelope;
+      }
+      return buffer;
+    }
+
+    function playMatchSound(delay) {
+      const Audio = window.AudioContext ?? window.webkitAudioContext;
+      if (!Audio) return;
+
+      const onset = performance.now() + delay;
+      const epoch = audioEpoch;
+      try {
+        audioContext ??= new Audio();
+        const play = () => {
+          if (epoch !== audioEpoch || audioContext.state !== 'running' || performance.now() - onset > 100) return;
+          const source = audioContext.createBufferSource();
+          const volume = audioContext.createGain();
+          matchSound ??= makeMatchSound(audioContext);
+          source.buffer = matchSound;
+          source.connect(volume);
+          volume.connect(audioContext.destination);
+          const start = audioContext.currentTime + Math.max(0, onset - performance.now()) / 1000;
+          const voice = { source, volume, start };
+          source.onended = () => {
+            matchVoices.delete(voice);
+            source.disconnect();
+            volume.disconnect();
+          };
+          source.start(start);
+          matchVoices.add(voice);
+        };
+        if (audioContext.state === 'running') play();
+        else audioContext.resume().then(play).catch(() => {});
+      } catch {
+        // Audio is optional on browsers or devices without an available output.
+      }
+    }
+
+    function stopMatchSounds() {
+      audioEpoch++;
+      for (const { source, volume, start } of matchVoices) {
+        const now = audioContext.currentTime;
+        if (now < start) source.stop();
+        else {
+          volume.gain.setValueAtTime(1, now);
+          volume.gain.linearRampToValueAtTime(0, now + .006);
+          source.stop(now + .006);
+        }
+      }
+      matchVoices.clear();
+    }
+
+    function mountEffect(group, duration) {
+      effects.append(group);
+      const timer = window.setTimeout(() => {
+        group.remove();
+        effectTimers.delete(timer);
+      }, duration);
+      effectTimers.add(timer);
+    }
+
+    function clearEffects() {
+      stopMatchSounds();
+      effectTimers.forEach(timer => window.clearTimeout(timer));
+      effectTimers.clear();
+      effects.replaceChildren();
+      mascot.getAnimations?.().forEach(animation => animation.cancel());
+      boardView.getAnimations?.({ subtree: true }).forEach(animation => animation.cancel());
+    }
+
+    function snapshotPair(pair) {
+      const bounds = arena.getBoundingClientRect();
+      const tiles = [pair.first, pair.second].map(index => {
+        const chip = chips.get(index);
+        const rect = chip.parentElement.getBoundingClientRect();
+        const left = rect.left - bounds.left;
+        const top = rect.top - bounds.top;
+        return {
+          left, top, width: rect.width, height: rect.height,
+          x: left + rect.width / 2, y: top + rect.height / 2,
+          value: chip.textContent,
+        };
+      });
+      return { tiles, rightEdge: bounds.width - 5 };
+    }
+
+    function drawTrace(group, start, end, travel, delay, fade) {
+      const dx = end.x - start.x;
+      const dy = end.y - start.y;
+      const distance = Math.hypot(dx, dy);
+      const length = `${distance}px`;
+      const trace = document.createElement('span');
+      trace.className = 'trace';
+      Object.assign(trace.style, { left: `${start.x}px`, top: `${start.y}px`, width: length });
+      trace.style.setProperty('--angle', `${Math.atan2(dy, dx)}rad`);
+      trace.style.setProperty('--length', length);
+      trace.style.setProperty('--tail', `${Math.min(31, Math.max(10, distance * .45))}px`);
+      trace.style.setProperty('--travel', `${travel}ms`);
+      trace.style.setProperty('--delay', `${delay}ms`);
+      trace.style.setProperty('--fade', `${fade}ms`);
+      const line = document.createElement('span');
+      line.className = 'trace-line';
+      trace.append(line);
+      if (!motion.matches) {
+        const runner = document.createElement('span');
+        runner.className = 'trace-runner';
+        const bead = document.createElement('span');
+        bead.className = 'trace-bead';
+        runner.append(bead);
+        trace.append(runner);
+      }
+      group.append(trace);
+    }
+
+    function lightGate(group, point, arrive) {
+      const gate = document.createElement('span');
+      gate.className = 'trace-gate';
+      gate.style.left = `${point.x}px`;
+      gate.style.top = `${point.y}px`;
+      gate.style.setProperty('--arrive', `${arrive}ms`);
+      group.append(gate);
+    }
+
+    function animateSugarFlight(particle, { dx, dy, delay, life, turn }) {
+      particle.style.setProperty('--delay', `${delay}ms`);
+      particle.style.setProperty('--life', `${life}ms`);
+      particle.style.setProperty('--mid-x', `${dx * .65}px`);
+      particle.style.setProperty('--mid-y', `${dy * .7 - 4}px`);
+      particle.style.setProperty('--x', `${dx}px`);
+      particle.style.setProperty('--y', `${dy + 6}px`);
+      particle.style.setProperty('--turn', `${turn * .55}deg`);
+      particle.style.setProperty('--spin', `${turn}deg`);
+    }
+
+    function addParticles(group, tile, reveal, heading, isDestination) {
+      const ghost = document.createElement('span');
+      ghost.className = 'ghost';
+      Object.assign(ghost.style, { left: `${tile.left}px`, top: `${tile.top}px`, width: `${tile.width}px`, height: `${tile.height}px` });
+      ghost.style.setProperty('--reveal', `${reveal}ms`);
+      const chip = document.createElement('span');
+      chip.className = 'chip';
+      chip.textContent = tile.value;
+      ghost.append(chip);
+      group.append(ghost);
+
+      const halo = document.createElement('span');
+      halo.className = 'match-halo';
+      halo.style.left = `${tile.x}px`;
+      halo.style.top = `${tile.y}px`;
+      halo.style.setProperty('--size', `${tile.width * .64}px`);
+      halo.style.setProperty('--reveal', `${reveal}ms`);
+      group.append(halo);
+
+      if (isDestination) {
+        const glint = document.createElement('span');
+        glint.className = 'match-glint';
+        glint.style.left = `${tile.x}px`;
+        glint.style.top = `${tile.y}px`;
+        glint.style.setProperty('--reveal', `${reveal}ms`);
+        group.append(glint);
+      }
+
+      sugarBits.slice(0, isDestination ? sugarBits.length : 3).forEach((bit, index) => {
+        const angle = heading + bit.bend;
+        const distance = Math.max(11, Math.min(38, tile.width * bit.reach));
+        const spark = document.createElement('span');
+        spark.className = 'spark';
+        spark.dataset.shape = bit.shape;
+        spark.style.left = `${tile.x}px`;
+        spark.style.top = `${tile.y}px`;
+        spark.style.setProperty('--color', bit.color);
+        spark.style.setProperty('--size', `${bit.size}px`);
+        animateSugarFlight(spark, {
+          dx: Math.cos(angle) * distance,
+          dy: Math.sin(angle) * distance,
+          delay: reveal + 17 + index * 11,
+          life: 211 + index * 15,
+          turn: index % 2 ? -75 : 88,
+        });
+        group.append(spark);
+      });
+    }
+
+    function showMatch({ tiles, rightEdge }, pair, reversed, points) {
+      const onlyFlash = motion.matches;
+      const group = document.createElement('div');
+      const [first, second] = tiles;
+      const [source, destination] = reversed ? [second, first] : tiles;
+      let reveal;
+      let heading;
+      if (pair.kind === 'wrap') {
+        const right = { x: rightEdge, y: first.y };
+        const left = { x: 5, y: second.y };
+        const segments = reversed ? [[second, left], [right, first]] : [[first, right], [left, second]];
+        const travels = segments.map(([start, end]) => Math.min(109, 57 + Math.round(Math.abs(end.x - start.x) * .21)));
+        const handoff = travels[0] + 8;
+        reveal = handoff + travels[1];
+        heading = reversed ? Math.PI : 0;
+        segments.forEach(([start, end], index) => drawTrace(group, start, end, travels[index], index === 0 ? 0 : handoff, reveal + 19));
+        if (!onlyFlash) {
+          lightGate(group, segments[0][1], travels[0]);
+          lightGate(group, segments[1][0], handoff);
+        }
+      } else {
+        const dx = destination.x - source.x;
+        const dy = destination.y - source.y;
+        reveal = Math.min(220, 112 + Math.round(Math.hypot(dx, dy) * .18));
+        heading = Math.atan2(dy, dx);
+        drawTrace(group, source, destination, reveal, 0, reveal + 19);
+      }
+
+      if (onlyFlash) {
+        for (const tile of tiles) {
+          const flash = document.createElement('span');
+          flash.className = 'match-flash';
+          Object.assign(flash.style, { left: `${tile.left}px`, top: `${tile.top}px`, width: `${tile.width}px`, height: `${tile.height}px` });
+          group.append(flash);
+        }
+      } else {
+        addParticles(group, source, reveal, heading + Math.PI, false);
+        addParticles(group, destination, reveal, heading, true);
+        const badge = document.createElement('span');
+        badge.className = 'score-pop';
+        badge.textContent = `+${points}`;
+        badge.style.left = `${destination.x}px`;
+        badge.style.top = `${destination.top}px`;
+        badge.style.setProperty('--reveal', `${reveal + 26}ms`);
+        group.append(badge);
+      }
+      mountEffect(group, onlyFlash ? 175 : reveal + 466);
+      return reveal;
+    }
+
+    function celebrate(reveal) {
+      const confetti = document.createElement('div');
+      for (let index = 0; index < 16; index++) {
+        const piece = document.createElement('span');
+        const angle = index * 2.4;
+        const distance = 52 + index % 5 * 17;
+        piece.className = 'confetti';
+        piece.dataset.shape = index % 3 === 0 ? 'star' : 'pearl';
+        piece.style.setProperty('--color', sparks[index % sparks.length]);
+        piece.style.setProperty('--size', `${5 + index % 4}px`);
+        animateSugarFlight(piece, {
+          dx: Math.cos(angle) * distance,
+          dy: Math.sin(angle) * distance * .72,
+          delay: reveal + 48 + index % 4 * 24,
+          life: 420 + index % 4 * 37,
+          turn: (index % 2 ? 1 : -1) * (80 + index * 16),
+        });
+        confetti.append(piece);
+      }
+      mountEffect(confetti, reveal + 675);
+    }
+
+    function completeMatch(pair, origin) {
+      const snapshot = snapshotPair(pair);
+      const values = [board[pair.first], board[pair.second]];
+      const next = clearPair(board, pair);
+      const points = scorePair(board, pair, next);
+      const layoutAnimations = boardView.getAnimations?.() ?? [];
+      const animateLayout = !motion.matches && (next.keptRows.length < rows.length || layoutAnimations.length > 0);
+      const oldHeight = animateLayout ? boardView.getBoundingClientRect().height : 0;
+      const oldTops = animateLayout ? next.keptRows.map(index => rows[index].getBoundingClientRect().top) : [];
+      for (const animation of layoutAnimations) animation.cancel();
+      history.push({ board, copies, score });
+      score += points;
+      recordBestScore();
+      replaceBoard(next.board);
+      announceBoard(`Matched ${values[0]} and ${values[1]} for ${points} ${points === 1 ? 'point' : 'points'}.`);
+      const reveal = showMatch(snapshot, pair, origin !== pair.first, points);
+      playMatchSound(motion.matches ? 0 : reveal);
+
+      if (motion.matches) return;
+      const settle = { duration: 210, delay: reveal + 32, fill: 'backwards', easing: 'cubic-bezier(.24,.7,.25,1)' };
+      const offsets = oldTops.map((top, index) => top - rows[index].getBoundingClientRect().top);
+      const nextHeight = animateLayout ? boardView.getBoundingClientRect().height : 0;
+      if (Math.abs(oldHeight - nextHeight) >= 1) {
+        boardView.animate?.([{ height: `${oldHeight}px` }, { height: `${nextHeight}px` }], settle);
+      }
+      offsets.forEach((offset, index) => {
+        if (Math.abs(offset) < 1) return;
+        rows[index].animate?.([{ transform: `translateY(${offset}px)` }, { transform: 'none' }], settle);
+      });
+      const won = analysis.count === 0;
+      mascot.getAnimations?.().forEach(animation => animation.cancel());
+      mascot.animate?.([
+        { transform: 'rotate(-9deg)' },
+        { transform: 'translateY(2px) scale(1.08,.92) rotate(-9deg)', offset: .2 },
+        { transform: `translateY(-${won ? 17 : 9}px) rotate(5deg)`, offset: .54 },
+        { transform: 'rotate(-9deg)' },
+      ], { duration: won ? 500 : 320, delay: reveal, easing: 'ease-out' });
+      if (won) {
+        boardView.style.setProperty('--victory-delay', `${reveal + 105}ms`);
+        celebrate(reveal);
+      }
+    }
+
+    function chooseTile(index) {
+      const first = selected;
+      cancelError();
+      hinted = [];
+      if (first === null || first === index) {
+        selected = first === null ? index : null;
+        paintMarks();
+        announceBoard();
+        return;
+      }
+
+      const pair = analysis.matches.get(matchKey(first, index));
+      if (pair) {
+        completeMatch(pair, first);
+        return;
+      }
+
+      selected = index;
+      rejected = [first, index];
+      paintMarks();
+      announce(numbersMatch(board[first], board[index]) ? 'No clear path.' : "Numbers don't match.", 'error');
+      if (!motion.matches) {
+        chips.get(index).animate?.([
+          { transform: 'none' }, { transform: 'translateX(-3px)' }, { transform: 'translateX(3px)' }, { transform: 'none' },
+        ], { duration: 245, easing: 'ease-out' });
+      }
+      errorTimer = window.setTimeout(() => {
+        rejected = [];
+        paintMarks();
+        announceBoard();
+      }, 1250);
+    }
+
+    boardView.addEventListener('click', event => {
+      const chip = event.target.closest('[data-index]');
+      if (chip) chooseTile(Number(chip.dataset.index));
+    });
+
+    boardView.addEventListener('focusin', event => {
+      const chip = event.target.closest('[data-index]');
+      if (!chip) return;
+      if (chips.has(tabStop)) chips.get(tabStop).tabIndex = -1;
+      tabStop = Number(chip.dataset.index);
+      chip.tabIndex = 0;
+    });
+
+    boardView.addEventListener('keydown', event => {
+      const step = arrowSteps[event.key];
+      const chip = event.target.closest('[data-index]');
+      if (!step || !chip) return;
+      event.preventDefault();
+      const index = Number(chip.dataset.index);
+      let row = Math.floor(index / width) + step[0];
+      let column = index % width + step[1];
+      while (row >= 0 && column >= 0 && column < width && row * width < board.length) {
+        const next = chips.get(row * width + column);
+        if (next) {
+          next.focus();
+          break;
+        }
+        row += step[0];
+        column += step[1];
+      }
+    });
+
+    addButton.addEventListener('click', () => {
+      if (addButton.disabled) return;
+      const addedFrom = board.length;
+      const focusIfDisabled = document.activeElement === addButton ? addButton : null;
+      clearEffects();
+      history.push({ board, copies, score });
+      copies--;
+      replaceBoard(appendRemaining(board), { addedFrom, focusIfDisabled });
+      announceBoard('Numbers added.');
+    });
+
+    hintButton.addEventListener('click', () => {
+      if (!analysis.firstPair) return;
+      const { first, second } = analysis.firstPair;
+      cancelError();
+      selected = null;
+      hinted = [first, second];
+      paintMarks();
+      announceBoard(`Try ${board[first]} and ${board[second]}.`);
+    });
+
+    undoButton.addEventListener('click', () => {
+      if (!history.length) return;
+      const previous = history.pop();
+      const focusIfDisabled = document.activeElement === undoButton ? undoButton : null;
+      copies = previous.copies;
+      score = previous.score;
+      clearEffects();
+      replaceBoard(previous.board, { focusIfDisabled });
+      announceBoard('Move undone.');
+    });
+
+    function newGame() {
+      clearEffects();
+      history.length = 0;
+      score = 0;
+      copies = difficulties[difficulty].copies;
+      tabStop = null;
+      roundStart = createBoard(difficulty, roundStart);
+      for (const button of difficultyButtons) {
+        button.setAttribute('aria-pressed', String(button.dataset.difficulty === difficulty));
+      }
+      replaceBoard(roundStart);
+      announceBoard('New game started.');
+    }
+
+    for (const button of difficultyButtons) {
+      button.addEventListener('click', () => {
+        const next = button.dataset.difficulty;
+        if (next === difficulty) return;
+        difficulty = next;
+        newGame();
+      });
+    }
+    motion.addEventListener?.('change', clearEffects);
+    window.addEventListener('resize', clearEffects);
+    newButton.addEventListener('click', newGame);
+    newGame();
+  </script>
+</body>
+</html>
